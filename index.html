@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ServiceNow IRM Implementation Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Navigation Header -->
+        <header class="nav-header">
+            <div class="nav-controls">
+                <button class="nav-btn" id="homeBtn">🏠 Home</button>
+                <button class="nav-btn" id="prevBtn">← Previous</button>
+                <span class="slide-counter">
+                    <span id="currentSlide">1</span> / <span id="totalSlides">12</span>
+                </span>
+                <button class="nav-btn" id="nextBtn">Next →</button>
+                <button class="nav-btn" id="printBtn">🖨 Print</button>
+            </div>
+        </header>
+
+        <!-- Slide Container -->
+        <div class="slide-container" id="slideContainer">
+            
+            <!-- Slide 1: Title Slide -->
+            <div class="slide active" data-slide="1">
+                <div class="slide-content title-slide">
+                    <h1>ServiceNow Integrated Risk Management (IRM)</h1>
+                    <h2>Complete Implementation Guide</h2>
+                    <div class="title-subtitle">
+                        <p>A comprehensive step-by-step overview for implementing</p>
+                        <p>enterprise risk management using ServiceNow platform</p>
+                    </div>
+                    <div class="servicenow-logo">
+                        <div class="logo-placeholder">ServiceNow</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: Overview -->
+            <div class="slide" data-slide="2">
+                <div class="slide-content">
+                    <h2>What is ServiceNow IRM?</h2>
+                    <div class="overview-grid">
+                        <div class="overview-item">
+                            <h3>🎯 Definition</h3>
+                            <p>A unified platform for identifying, assessing, and managing enterprise risks while ensuring regulatory compliance across the organization.</p>
+                        </div>
+                        <div class="overview-item">
+                            <h3>💼 Key Benefits</h3>
+                            <ul>
+                                <li>Centralized risk visibility and management</li>
+                                <li>Automated compliance monitoring</li>
+                                <li>Real-time risk assessment and reporting</li>
+                                <li>Integrated workflow automation</li>
+                            </ul>
+                        </div>
+                        <div class="overview-item">
+                            <h3>🔗 Platform Integration</h3>
+                            <p>Seamlessly integrates with existing ServiceNow modules including ITSM, HRSD, and CSM for comprehensive enterprise risk coverage.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: IRM Modules Overview -->
+            <div class="slide" data-slide="3">
+                <div class="slide-content">
+                    <h2>Core IRM Modules</h2>
+                    <div class="modules-grid">
+                        <div class="module-card">
+                            <h4>🎯 Risk Management</h4>
+                            <p>Identify, assess, and manage enterprise risks with continuous monitoring and automated risk assessments</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>📋 Policy & Compliance</h4>
+                            <p>Automate policy lifecycles and continuously monitor for compliance across multiple frameworks</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>⚙️ Operational Risk</h4>
+                            <p>Manage operational risks with risk control self-assessments and continuous monitoring</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>🔍 Audit Management</h4>
+                            <p>Manage complete audit lifecycle from planning to reporting with automated workflows</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>🤝 Vendor Risk</h4>
+                            <p>Assess and monitor third-party vendor risks throughout the vendor lifecycle</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>🏢 Business Continuity</h4>
+                            <p>Develop and maintain business continuity and disaster recovery plans</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Implementation Roadmap -->
+            <div class="slide" data-slide="4">
+                <div class="slide-content">
+                    <h2>Implementation Roadmap</h2>
+                    <div class="roadmap">
+                        <div class="phase-card">
+                            <div class="phase-header">
+                                <h3>Phase 1: Planning & Assessment</h3>
+                                <span class="duration">2-4 weeks</span>
+                            </div>
+                            <ul>
+                                <li>Define objectives and scope</li>
+                                <li>Assess current processes</li>
+                                <li>Identify stakeholders</li>
+                                <li>Create project plan</li>
+                            </ul>
+                            <div class="deliverables">
+                                <strong>Deliverables:</strong> Requirements document, Project charter, Stakeholder map
+                            </div>
+                        </div>
+                        <div class="phase-card">
+                            <div class="phase-header">
+                                <h3>Phase 2: Configuration & Setup</h3>
+                                <span class="duration">4-8 weeks</span>
+                            </div>
+                            <ul>
+                                <li>Install IRM modules</li>
+                                <li>Configure risk frameworks</li>
+                                <li>Set up workflows</li>
+                                <li>Create dashboards</li>
+                            </ul>
+                            <div class="deliverables">
+                                <strong>Deliverables:</strong> Configured system, Test environment, User roles
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Step-by-Step Configuration -->
+            <div class="slide" data-slide="5">
+                <div class="slide-content">
+                    <h2>Step-by-Step Configuration Guide</h2>
+                    <div class="config-steps">
+                        <div class="step-item">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Initial System Setup</h4>
+                                <p>Install IRM plugins and configure basic system settings</p>
+                                <ul>
+                                    <li>Activate IRM plugin suite</li>
+                                    <li>Configure system properties</li>
+                                    <li>Set up data sources</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Risk Register Creation</h4>
+                                <p>Establish risk categories and assessment methodologies</p>
+                                <ul>
+                                    <li>Define risk categories</li>
+                                    <li>Create risk scoring matrix</li>
+                                    <li>Configure risk appetite levels</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Workflow Automation</h4>
+                                <p>Configure automated workflows for risk processes</p>
+                                <ul>
+                                    <li>Set up approval workflows</li>
+                                    <li>Configure notifications</li>
+                                    <li>Define escalation rules</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Key Workflows -->
+            <div class="slide" data-slide="6">
+                <div class="slide-content">
+                    <h2>Key Workflows and Processes</h2>
+                    <div class="workflow-container">
+                        <div class="workflow-item">
+                            <h3>🔍 Risk Assessment Workflow</h3>
+                            <div class="workflow-steps">
+                                <span class="workflow-step">Risk Identification</span>
+                                <span class="arrow">→</span>
+                                <span class="workflow-step">Risk Analysis</span>
+                                <span class="arrow">→</span>
+                                <span class="workflow-step">Risk Evaluation</span>
+                                <span class="arrow">→</span>
+                                <span class="workflow-step">Treatment</span>
+                                <span class="arrow">→</span>
+                                <span class="workflow-step">Monitoring</span>
+                            </div>
+                        </div>
+                        <div class="workflow-item">
+                            <h3>📋 Compliance Monitoring Workflow</h3>
+                            <div class="workflow-steps">
+                                <span class="workflow-step">Policy Mapping</span>
+                                <span class="arrow">→</span>
+                                <span class="workflow-step">Control Testing</span>
+                                <span class="arrow">→</span>
+                                <span class="workflow-step">Evidence Collection</span>
+                                <span class="arrow">→</span>
+                                <span class="workflow-step">Scoring</span>
+                                <span class="arrow">→</span>
+                                <span class="workflow-step">Remediation</span>
+                            </div>
+                        </div>
+                        <div class="workflow-item">
+                            <h3>🔍 Audit Management Workflow</h3>
+                            <div class="workflow-steps">
+                                <span class="workflow-step">Planning</span>
+                                <span class="arrow">→</span>
+                                <span class="workflow-step">Scoping</span>
+                                <span class="arrow">→</span>
+                                <span class="workflow-step">Fieldwork</span>
+                                <span class="arrow">→</span>
+                                <span class="workflow-step">Documentation</span>
+                                <span class="arrow">→</span>
+                                <span class="workflow-step">Reporting</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Forms and UI -->
+            <div class="slide" data-slide="7">
+                <div class="slide-content">
+                    <h2>Key Forms and User Interfaces</h2>
+                    <div class="forms-grid">
+                        <div class="form-item">
+                            <h4>📝 Risk Register Form</h4>
+                            <ul>
+                                <li>Risk description and categorization</li>
+                                <li>Impact and probability scoring</li>
+                                <li>Control effectiveness assessment</li>
+                                <li>Mitigation plans and timelines</li>
+                            </ul>
+                        </div>
+                        <div class="form-item">
+                            <h4>📊 Assessment Forms</h4>
+                            <ul>
+                                <li>Dynamic question sets</li>
+                                <li>Automated scoring calculations</li>
+                                <li>Evidence attachment capabilities</li>
+                                <li>Workflow-driven approvals</li>
+                            </ul>
+                        </div>
+                        <div class="form-item">
+                            <h4>📈 Compliance Dashboard</h4>
+                            <ul>
+                                <li>Real-time compliance status</li>
+                                <li>Regulatory framework mapping</li>
+                                <li>Control effectiveness metrics</li>
+                                <li>Trend analysis and reporting</li>
+                            </ul>
+                        </div>
+                        <div class="form-item">
+                            <h4>🔍 Audit Workspace</h4>
+                            <ul>
+                                <li>Centralized audit engagement view</li>
+                                <li>Fieldwork task management</li>
+                                <li>Finding documentation</li>
+                                <li>Report generation tools</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 8: Dashboard and Reporting -->
+            <div class="slide" data-slide="8">
+                <div class="slide-content">
+                    <h2>Dashboard and Reporting Capabilities</h2>
+                    <div class="dashboard-grid">
+                        <div class="dashboard-item">
+                            <h4>📊 Executive Dashboards</h4>
+                            <p>High-level risk and compliance metrics for leadership visibility</p>
+                            <ul>
+                                <li>Enterprise risk heat maps</li>
+                                <li>Compliance trend analysis</li>
+                                <li>Key risk indicators (KRIs)</li>
+                            </ul>
+                        </div>
+                        <div class="dashboard-item">
+                            <h4>🎯 Risk Heatmaps</h4>
+                            <p>Visual representation of risk landscape across the organization</p>
+                            <ul>
+                                <li>Risk plotting by impact/probability</li>
+                                <li>Real-time risk status updates</li>
+                                <li>Drill-down capabilities</li>
+                            </ul>
+                        </div>
+                        <div class="dashboard-item">
+                            <h4>✅ Compliance Scorecards</h4>
+                            <p>Comprehensive compliance status tracking and reporting</p>
+                            <ul>
+                                <li>Framework-specific scorecards</li>
+                                <li>Control effectiveness ratings</li>
+                                <li>Exception tracking</li>
+                            </ul>
+                        </div>
+                        <div class="dashboard-item">
+                            <h4>📋 Audit Reports</h4>
+                            <p>Automated audit status and findings reporting</p>
+                            <ul>
+                                <li>Audit pipeline visibility</li>
+                                <li>Finding remediation tracking</li>
+                                <li>Management letter generation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 9: User Roles -->
+            <div class="slide" data-slide="9">
+                <div class="slide-content">
+                    <h2>User Roles and Permissions</h2>
+                    <div class="roles-container">
+                        <div class="role-card">
+                            <h3>👨‍💼 Risk Manager</h3>
+                            <div class="role-section">
+                                <h4>Responsibilities:</h4>
+                                <ul>
+                                    <li>Risk identification and assessment</li>
+                                    <li>Risk mitigation planning</li>
+                                    <li>Risk monitoring and reporting</li>
+                                </ul>
+                            </div>
+                            <div class="role-section">
+                                <h4>Permissions:</h4>
+                                <ul>
+                                    <li>Full risk module access</li>
+                                    <li>Dashboard creation rights</li>
+                                    <li>Assessment configuration</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="role-card">
+                            <h3>📋 Compliance Manager</h3>
+                            <div class="role-section">
+                                <h4>Responsibilities:</h4>
+                                <ul>
+                                    <li>Policy management oversight</li>
+                                    <li>Compliance monitoring</li>
+                                    <li>Regulatory mapping</li>
+                                </ul>
+                            </div>
+                            <div class="role-section">
+                                <h4>Permissions:</h4>
+                                <ul>
+                                    <li>Policy module access</li>
+                                    <li>Compliance testing rights</li>
+                                    <li>Regulatory updates</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="role-card">
+                            <h3>🔍 Auditor</h3>
+                            <div class="role-section">
+                                <h4>Responsibilities:</h4>
+                                <ul>
+                                    <li>Audit planning and execution</li>
+                                    <li>Fieldwork management</li>
+                                    <li>Finding documentation</li>
+                                </ul>
+                            </div>
+                            <div class="role-section">
+                                <h4>Permissions:</h4>
+                                <ul>
+                                    <li>Audit module access</li>
+                                    <li>Finding creation rights</li>
+                                    <li>Report generation</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 10: Best Practices -->
+            <div class="slide" data-slide="10">
+                <div class="slide-content">
+                    <h2>Best Practices and Implementation Tips</h2>
+                    <div class="best-practices-grid">
+                        <div class="practice-item">
+                            <h4>✅ Configuration Best Practices</h4>
+                            <ul>
+                                <li>Start with standard risk frameworks</li>
+                                <li>Customize gradually based on needs</li>
+                                <li>Maintain consistent naming conventions</li>
+                                <li>Implement proper data governance</li>
+                            </ul>
+                        </div>
+                        <div class="practice-item">
+                            <h4>⚠️ Common Pitfalls to Avoid</h4>
+                            <ul>
+                                <li>Over-customization in initial phases</li>
+                                <li>Insufficient user training</li>
+                                <li>Poor change management</li>
+                                <li>Lack of executive sponsorship</li>
+                            </ul>
+                        </div>
+                        <div class="practice-item">
+                            <h4>🎯 Success Factors</h4>
+                            <ul>
+                                <li>Strong project governance</li>
+                                <li>Regular stakeholder communication</li>
+                                <li>Phased implementation approach</li>
+                                <li>Continuous improvement mindset</li>
+                            </ul>
+                        </div>
+                        <div class="practice-item">
+                            <h4>🔄 Change Management Tips</h4>
+                            <ul>
+                                <li>Involve end users in design</li>
+                                <li>Provide comprehensive training</li>
+                                <li>Create quick wins early</li>
+                                <li>Monitor adoption metrics</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 11: ROI and Business Value -->
+            <div class="slide" data-slide="11">
+                <div class="slide-content">
+                    <h2>ROI and Business Value</h2>
+                    <div class="roi-metrics">
+                        <div class="metric-card highlight">
+                            <h3>235%</h3>
+                            <p>ROI over 3 years</p>
+                        </div>
+                        <div class="metric-card">
+                            <h3>52%</h3>
+                            <p>Reduction in enterprise risk</p>
+                        </div>
+                        <div class="metric-card">
+                            <h3>66%</h3>
+                            <p>Faster vendor assessments</p>
+                        </div>
+                        <div class="metric-card">
+                            <h3>20%</h3>
+                            <p>Reduction in compliance failures</p>
+                        </div>
+                    </div>
+                    <div class="value-proposition">
+                        <h3>Key Value Drivers</h3>
+                        <div class="value-grid">
+                            <div class="value-item">
+                                <h4>💰 Cost Savings</h4>
+                                <p>Reduced manual processes, automated compliance monitoring, and streamlined audit activities</p>
+                            </div>
+                            <div class="value-item">
+                                <h4>⚡ Efficiency Improvements</h4>
+                                <p>Faster risk assessments, automated workflows, and integrated reporting capabilities</p>
+                            </div>
+                            <div class="value-item">
+                                <h4>🔒 Risk Reduction</h4>
+                                <p>Enhanced visibility, proactive risk management, and improved decision-making</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 12: Next Steps -->
+            <div class="slide" data-slide="12">
+                <div class="slide-content">
+                    <h2>Next Steps and Resources</h2>
+                    <div class="next-steps">
+                        <div class="checklist-section">
+                            <h3>📋 Implementation Checklist</h3>
+                            <div class="checklist">
+                                <label><input type="checkbox"> Define project scope and objectives</label>
+                                <label><input type="checkbox"> Assemble implementation team</label>
+                                <label><input type="checkbox"> Conduct current state assessment</label>
+                                <label><input type="checkbox"> Create detailed project plan</label>
+                                <label><input type="checkbox"> Set up development environment</label>
+                                <label><input type="checkbox"> Begin configuration phase</label>
+                            </div>
+                        </div>
+                        <div class="resources-section">
+                            <h3>📚 Training Resources</h3>
+                            <ul>
+                                <li>ServiceNow Learning Portal</li>
+                                <li>IRM Implementation Guide</li>
+                                <li>Community Forums and Knowledge Base</li>
+                                <li>Certification Programs</li>
+                            </ul>
+                        </div>
+                        <div class="contact-section">
+                            <h3>📞 Support Contacts</h3>
+                            <ul>
+                                <li>ServiceNow Customer Success Team</li>
+                                <li>Partner Implementation Services</li>
+                                <li>Technical Support Portal</li>
+                                <li>User Community Groups</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="conclusion">
+                        <h3>Ready to Get Started?</h3>
+                        <p>ServiceNow IRM provides a comprehensive platform for managing enterprise risk. Begin your implementation journey today!</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
